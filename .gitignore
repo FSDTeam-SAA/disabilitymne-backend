@@ -5,4 +5,8 @@ logs
 keys
 .DS_Store
 *.p8
-config.bat
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
